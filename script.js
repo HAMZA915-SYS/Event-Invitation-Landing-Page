@@ -43,7 +43,7 @@ window.addEventListener("load", revealOnScroll);
 revealOnScroll(); // Initial check
 
 /* -------- COUNTDOWN TIMER -------- */
-const eventDate = new Date("January 01, 2026 12:00:00").getTime();
+const eventDate = new Date("January 01, 2026 7:00:00").getTime();
 
 setInterval(() => {
   const now = new Date().getTime();
